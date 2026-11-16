@@ -27,10 +27,6 @@ is the numerical layer for that boundary: fixed-point and interval arithmetic
 with documented, test-verified error budgets, so a VM can decide which
 computations can be reversed exactly and what a rollback must undo.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![no deps](https://img.shields.io/badge/dependencies-0-green.svg)]()
-[![Release](https://img.shields.io/github/v/release/kostyk348/phase-math?sort=semver&color=blue)](https://github.com/kostyk348/phase-math/releases)
-[![Last commit](https://img.shields.io/github/last-commit/kostyk348/phase-math?branch=main)](https://github.com/kostyk348/phase-math/commits/main)
 
 ## Quickstart
 
